@@ -9,6 +9,8 @@ Este repositório contém um tutorial de API em Go. Ele mostra como estruturar u
 ## Pré-requisitos
 
 - Go 1.20+
+- PostgreSQL
+- Docker
 - Git
 
 ## Instalação
